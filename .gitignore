@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Output folders (don't commit transcripts or source media)
+transcripts/
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mkv
+*.avi
+*.mov
